@@ -1,3 +1,8 @@
+# PROJE HAKKINDA
+
+JavaScript kullanarak dinamik bir blog arayüzü oluşturdum. Menü elemanlarını ve haber içeriklerini JavaScript ile sayfaya ekledim; menünün açılıp kapanmasını ve haber içeriklerinin genişletilip daraltılmasını sağladım.
+
+
 # DigiBlog
 
 Donanım alanına odaklanan bir dijital haber portalı, web sayfalarına dinamik içerikler eklemek için `Component Fonksiyonları` yazdırmak istiyor.
